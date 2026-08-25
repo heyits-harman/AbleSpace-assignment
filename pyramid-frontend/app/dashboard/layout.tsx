@@ -34,7 +34,7 @@ export default function DashboardLayout({
   return (
     <div className="flex h-screen bg-white">
       {/* Sidebar */}
-      <div className="w-56 border-r border-gray-200 bg-white flex flex-col">
+      <div className="w-56 border-r border-gray-100 bg-white flex flex-col">
         {/* Logo/Brand */}
         <div className="p-4 border-b border-gray-200">
           <div className="flex items-center gap-2">
